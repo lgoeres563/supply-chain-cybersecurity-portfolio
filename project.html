@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supply Chain Cybersecurity Case Study | Luke Goeres</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="project-page">
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="logo">Luke<span>Goeres</span></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="project.html" class="active">Project</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero-compact">
+      <div class="container">
+        <p class="pill-label">Capstone Case Study</p>
+        <h1>Supply Chain Management Plan &amp; Cybersecurity Policy</h1>
+        <p class="tagline">
+          A complete supply chain cybersecurity and vendor risk management program, designed for a modern
+          organization that relies heavily on third-party services, SaaS, and global suppliers.
+        </p>
+        <div class="hero-actions">
+          <a href="docs/Supply Chain Management Plan and Policy.pdf" class="btn primary">Download Full Policy (PDF)</a>
+          <a href="docs/SupplyChainPortfolioKit.pdf" class="btn ghost">Download Portfolio Summary</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Problem Space</h2>
+          <p>
+            Modern enterprises rely on large, complex supply chains: software providers, logistics partners,
+            manufacturers, cloud platforms, and specialized vendors. Each relationship introduces new
+            attack surfaces and opportunities for compromise.
+          </p>
+          <p>
+            Attackers increasingly target these third parties because they often have weaker security controls
+            while still having access to sensitive data, systems, or network paths into larger organizations.
+            High-profile breaches and incidents have demonstrated how disruptive supply chain attacks can be
+            to operations, reputation, and compliance.
+          </p>
+        </div>
+        <div>
+          <h3>Project Goals</h3>
+          <ul class="checklist">
+            <li>Define a structured, repeatable approach to vendor security and supply chain cyber risk.</li>
+            <li>Align with NIST CSF and NIST SP 800-53 Rev. 5 to leverage proven best practices.</li>
+            <li>Clarify governance and accountability for leadership, legal, HR, IT, and InfoSec.</li>
+            <li>Implement practical processes for vendor onboarding, monitoring, and incident response.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>Solution Overview</h2>
+        <p>
+          The resulting program is a full Supply Chain Management Plan and Policy that defines how the
+          organization identifies, protects against, detects, responds to, and recovers from cyber risks arising
+          from vendors and third parties. It uses the NIST Cybersecurity Framework as a backbone and maps
+          controls to NIST SP 800-53 Rev. 5 where appropriate.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Governance &amp; Roles</h3>
+            <p>
+              Clearly defines responsibilities for the CIO, CISO, CSO, legal counsel, HR, IT management,
+              security analysts, and external assessors. Aligns cybersecurity decisions with business
+              objectives and risk appetite.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Vendor Lifecycle</h3>
+            <p>
+              Establishes a vendor lifecycle including risk questionnaires, breach history review, risk scoring,
+              onboarding decisions, periodic reassessment, and termination procedures.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Continuous Monitoring</h3>
+            <p>
+              Recommends using external rating platforms and penetration testing to continuously evaluate
+              third-party security posture and track remediation of identified issues.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Incident Readiness</h3>
+            <p>
+              Describes communication expectations, notification timelines, and coordination with internal
+              incident response teams when a vendor or supplier experiences a security incident.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Architecture &amp; NIST Mapping</h2>
+        <div class="arch-grid">
+          <div>
+            <h3>NIST CSF Functions</h3>
+            <ul>
+              <li><strong>Identify:</strong> Asset management, business environment, risk assessment, supply chain risk.</li>
+              <li><strong>Protect:</strong> Access control, awareness and training, maintenance, protective technology.</li>
+              <li><strong>Detect:</strong> Anomalies and events, continuous monitoring, detection processes.</li>
+              <li><strong>Respond:</strong> Response planning, analysis, communications, mitigation, improvements.</li>
+              <li><strong>Recover:</strong> Recovery planning, improvements, stakeholder communications.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Example Control Areas</h3>
+            <ul>
+              <li>Vendor asset inventories and data access definitions.</li>
+              <li>Security questionnaires and documented risk scores.</li>
+              <li>Backup and recovery expectations for vendors and internal teams.</li>
+              <li>Training requirements for employees and vendor-facing staff.</li>
+              <li>Use of cloud backups, secured remote access, and prohibited removable media.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>Vendor Risk Lifecycle Diagram (Text Representation)</h2>
+        <div class="diagram-box">
+          <pre>
+[Vendor Request]
+      ↓
+[Security &amp; Risk Questionnaire]
+      ↓
+[Evidence Review (certifications, policies, breach history)]
+      ↓
+[Risk Scoring &amp; Tier Assignment]
+      ↓
+[Approval &amp; Contracting]  ←→  [Remediation Requirements]
+      ↓
+[Onboarding &amp; Access Provisioning]
+      ↓
+[Continuous Monitoring &amp; Periodic Reassessment]
+      ↓
+[Offboarding, Access Removal &amp; Data Handling]
+          </pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <h2>What I Learned</h2>
+          <p>
+            This project reinforced how important it is to look beyond internal systems and consider the
+            entire supply chain ecosystem as part of an organization’s attack surface. Writing the policy forced
+            me to think like a GRC professional, a security engineer, and a business leader at the same time.
+          </p>
+          <p>
+            It also helped me build fluency with NIST CSF and NIST 800-53 control families, and showed how
+            those frameworks can be turned into concrete processes, requirements, and responsibilities that
+            real teams can follow.
+          </p>
+        </div>
+        <div>
+          <h3>Key Takeaways</h3>
+          <ul class="checklist">
+            <li>How to operationalize supply chain security using established frameworks.</li>
+            <li>The importance of vendor selection, onboarding, and continuous monitoring.</li>
+            <li>The need for clear, documented roles and processes across business units.</li>
+            <li>How incident response must extend to vendors and third parties.</li>
+            <li>The value of clear, accessible documentation for non-technical stakeholders.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>How This Translates to Real-World Work</h2>
+        <p>
+          In a professional environment, this type of document could serve as a starting point for a formal
+          supply chain cybersecurity and third-party risk program. It demonstrates the ability to:
+        </p>
+        <ul class="checklist">
+          <li>Design policies that align with regulatory and industry standards.</li>
+          <li>Bridge communication between technical and non-technical stakeholders.</li>
+          <li>Define measurable expectations for vendors and internal teams.</li>
+          <li>Support security reviews, audits, and compliance assessments.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Luke Goeres. All rights reserved.</p>
+      <p class="footer-note">Supply Chain Cybersecurity &amp; Vendor Risk Management Portfolio Project.</p>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
